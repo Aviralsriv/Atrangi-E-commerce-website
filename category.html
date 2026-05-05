@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atrangi - Category Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-main">
+      <a href="index.html" class="logo">Atrangi<span>.</span></a>
+      <div class="search-bar">
+        <select><option>All</option></select>
+        <input type="text" placeholder="Search Atrangi">
+        <button onclick="window.location.href='category.html'">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f1111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="nav-tools">
+        <a href="signin.html" class="nav-item">
+          <span>Hello, sign in</span>
+          <span>Account & Lists</span>
+        </a>
+        <a href="cart.html" class="cart">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-count">0</span>
+          <span>Cart</span>
+        </a>
+      </div>
+    </div>
+    <div class="nav-bottom">
+      <a href="category.html">All</a><a href="category.html">Fresh</a><a href="category.html">Sell</a>
+    </div>
+  </header>
+
+  <main style="padding: 20px;">
+    <h1 style="font-weight: 400; margin-bottom: 20px;">Results for "All Products"</h1>
+    <div style="display: grid; grid-template-columns: 250px 1fr; gap: 30px;">
+      <div class="sidebar" style="background: white; padding: 20px; border-radius: 8px;">
+        <h3 style="margin-bottom: 15px; font-weight: 700;">Departments</h3>
+        <ul style="line-height: 2; font-size: 14px;">
+          <li><a href="#" style="color: #007185; font-weight: 700;">Electronics</a></li>
+          <li style="margin-left: 10px;"><a href="#">Computers & Accessories</a></li>
+          <li style="margin-left: 10px;"><a href="#">Cameras & Photography</a></li>
+          <li style="margin-left: 10px;"><a href="#">Mobile Phones</a></li>
+          <li style="margin-left: 10px;"><a href="#">Audio & Home Theater</a></li>
+          <li style="margin-left: 10px;"><a href="#">Video Games</a></li>
+        </ul>
+        <hr style="margin: 20px 0; border: 0; border-top: 1px solid var(--border-color);">
+        <h3 style="margin-bottom: 15px; font-weight: 700;">Price</h3>
+        <ul style="line-height: 2; font-size: 14px; color: #007185;">
+          <li><a href="#">Under ₹1,000</a></li>
+          <li><a href="#">₹1,000 - ₹5,000</a></li>
+          <li><a href="#">₹5,000 - ₹10,000</a></li>
+          <li><a href="#">Over ₹10,000</a></li>
+        </ul>
+      </div>
+      
+      <div class="search-results" style="display: grid; gap: 20px;">
+        <div class="result-item" style="background: white; padding: 20px; border-radius: 8px; display: flex; gap: 20px;">
+          <img src="images/smartphone.png" alt="Product" style="width: 200px; height: 200px; object-fit: contain;">
+          <div>
+            <h2 style="font-size: 20px; font-weight: 500; margin-bottom: 10px;"><a href="product.html">Atrangi Pro Max Smartphone - 5G, 256GB Storage</a></h2>
+            <div style="color: #ffa41c; margin-bottom: 10px; font-size: 14px;">★★★★☆ <span>4,521</span></div>
+            <div style="font-size: 24px; font-weight: 500; margin-bottom: 10px;">₹89,999</div>
+            <p style="font-size: 12px; color: #565959; margin-bottom: 10px;">FREE Delivery by Atrangi</p>
+            <button class="btn btn-primary" onclick="alert('Added to cart!'); window.location.href='cart.html';">Add to cart</button>
+          </div>
+        </div>
+        
+        <div class="result-item" style="background: white; padding: 20px; border-radius: 8px; display: flex; gap: 20px;">
+          <img src="images/laptop.png" alt="Product" style="width: 200px; height: 200px; object-fit: contain;">
+          <div>
+            <h2 style="font-size: 20px; font-weight: 500; margin-bottom: 10px;"><a href="product-laptop.html">Atrangi Book Pro 16 - M3 Max chip, 36GB Unified Memory</a></h2>
+            <div style="color: #ffa41c; margin-bottom: 10px; font-size: 14px;">★★★★★ <span>4,120</span></div>
+            <div style="font-size: 24px; font-weight: 500; margin-bottom: 10px;">₹2,49,999</div>
+            <p style="font-size: 12px; color: #565959; margin-bottom: 10px;">FREE Delivery by Atrangi</p>
+            <button class="btn btn-primary" onclick="alert('Added to cart!'); window.location.href='cart.html';">Add to cart</button>
+          </div>
+        </div>
+        
+        <div class="result-item" style="background: white; padding: 20px; border-radius: 8px; display: flex; gap: 20px;">
+          <img src="images/headphones.png" alt="Product" style="width: 200px; height: 200px; object-fit: contain;">
+          <div>
+            <h2 style="font-size: 20px; font-weight: 500; margin-bottom: 10px;"><a href="product-headphones.html">Atrangi SoundMax Wireless Noise Cancelling Over-Ear Headphones</a></h2>
+            <div style="color: #ffa41c; margin-bottom: 10px; font-size: 14px;">★★★★☆ <span>12,054</span></div>
+            <div style="font-size: 24px; font-weight: 500; margin-bottom: 10px;">₹29,999</div>
+            <p style="font-size: 12px; color: #565959; margin-bottom: 10px;">FREE Delivery by Atrangi</p>
+            <button class="btn btn-primary" onclick="alert('Added to cart!'); window.location.href='cart.html';">Add to cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <footer>
+    <div class="footer-bottom">
+      <p>&copy; 2026, Atrangi.com, Inc. or its affiliates</p>
+    </div>
+  </footer>
+</body>
+</html>

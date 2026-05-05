@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atrangi - Select a payment method</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body style="background: var(--bg-light);">
+  <header class="checkout-header">
+    <a href="index.html" class="logo" style="font-size: 28px;">Atrangi<span style="color: var(--accent-color);">.</span></a>
+  </header>
+
+  <main>
+    <div class="checkout-container" style="display: grid; grid-template-columns: 1fr 300px; gap: 30px;">
+      <div class="checkout-step" style="grid-column: 1 / 2;">
+        <h2><span style="background: #e7e9ec;">&#10003;</span> Delivery address</h2>
+        <div style="margin-bottom: 30px; padding-left: 40px; font-size: 14px;">
+          <strong>Aviral</strong><br>
+          123 Tech Park, Sector 4<br>
+          New Delhi, Delhi, 110001<br>
+          <a href="checkout-address.html" style="color: #007185;">Change</a>
+        </div>
+        
+        <h2><span>2</span> Select a payment method</h2>
+        
+        <div class="checkout-form">
+          <label class="payment-method">
+            <input type="radio" name="payment" checked>
+            <div>
+              <strong>Credit or debit card</strong><br>
+              <span style="font-size: 12px; color: var(--text-muted);">Atrangi accepts all major cards.</span>
+              <div style="margin-top: 10px;">
+                <input type="text" placeholder="Card number" style="padding: 8px; border: 1px solid var(--border-color); border-radius: 4px; width: 200px; margin-right: 10px;">
+                <input type="text" placeholder="MM/YY" style="padding: 8px; border: 1px solid var(--border-color); border-radius: 4px; width: 80px; margin-right: 10px;">
+                <input type="text" placeholder="CVV" style="padding: 8px; border: 1px solid var(--border-color); border-radius: 4px; width: 60px;">
+              </div>
+            </div>
+          </label>
+          
+          <label class="payment-method">
+            <input type="radio" name="payment">
+            <div>
+              <strong>UPI</strong><br>
+              <span style="font-size: 12px; color: var(--text-muted);">Pay directly from your bank account.</span>
+            </div>
+          </label>
+          
+          <label class="payment-method">
+            <input type="radio" name="payment">
+            <div>
+              <strong>Net Banking</strong><br>
+              <span style="font-size: 12px; color: var(--text-muted);">All major banks are supported.</span>
+            </div>
+          </label>
+          
+          <label class="payment-method">
+            <input type="radio" name="payment">
+            <div>
+              <strong>Cash on Delivery (COD)</strong><br>
+              <span style="font-size: 12px; color: var(--text-muted);">Pay when your order arrives.</span>
+            </div>
+          </label>
+          
+          <div style="margin-top: 30px;">
+            <button class="btn btn-primary" style="padding: 10px 30px;" onclick="alert('Order Placed Successfully! Thank you for shopping with Atrangi.'); window.location.href='index.html';">Place Your Order</button>
+          </div>
+        </div>
+      </div>
+      
+      <div style="grid-column: 2 / 3;">
+        <div class="order-summary">
+          <button class="btn btn-primary" style="width: 100%; margin-bottom: 20px;" onclick="alert('Order Placed Successfully! Thank you for shopping with Atrangi.'); window.location.href='index.html';">Place Your Order</button>
+          <p style="font-size: 12px; text-align: center; margin-bottom: 20px;">By placing your order, you agree to Atrangi's <a href="#" style="color: #007185;">privacy notice</a> and <a href="#" style="color: #007185;">conditions of use</a>.</p>
+          
+          <h3 style="margin-bottom: 15px; font-weight: 500;">Order Summary</h3>
+          <div class="order-row">
+            <span>Items:</span>
+            <span>₹89,999.00</span>
+          </div>
+          <div class="order-row">
+            <span>Delivery:</span>
+            <span>₹0.00</span>
+          </div>
+          <div class="order-row">
+            <span>Total:</span>
+            <span>₹89,999.00</span>
+          </div>
+          <div class="order-row">
+            <span>Promotion Applied:</span>
+            <span>-₹0.00</span>
+          </div>
+          
+          <div class="order-row order-total">
+            <span>Order Total:</span>
+            <span>₹89,999.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <footer style="background: transparent; color: var(--text-muted); border-top: 1px solid var(--border-color); margin-top: auto; padding: 20px;">
+    <p style="text-align: center; font-size: 12px;">
+      <a href="#" style="color: #0066c0;">Conditions of Use</a> | 
+      <a href="#" style="color: #0066c0;">Privacy Notice</a> <br><br>
+      &copy; 2026, Atrangi.com, Inc. or its affiliates
+    </p>
+  </footer>
+</body>
+</html>

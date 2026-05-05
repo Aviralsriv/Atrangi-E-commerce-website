@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atrangi Shopping Cart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-main">
+      <a href="index.html" class="logo">Atrangi<span>.</span></a>
+      <div class="search-bar">
+        <select><option>All</option></select>
+        <input type="text" placeholder="Search Atrangi">
+        <button>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f1111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="nav-tools">
+        <a href="signin.html" class="nav-item">
+          <span>Hello, sign in</span>
+          <span>Account & Lists</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main style="background: var(--bg-light);">
+    <div class="cart-container">
+      <div class="cart-items">
+        <h1>Shopping Cart</h1>
+        <p style="text-align: right; color: #565959; font-size: 14px;">Price</p>
+        <hr style="border: 0; border-top: 1px solid var(--border-color); margin-bottom: 20px;">
+        
+        <div class="cart-item">
+          <img src="images/smartphone.png" alt="Product Image">
+          <div class="cart-item-info">
+            <h2>Atrangi Pro Max Smartphone - 5G, 256GB Storage, 120Hz OLED Display, Midnight Black</h2>
+            <p class="stock-status">In stock</p>
+            <p style="font-size: 12px; margin-bottom: 10px;">Eligible for FREE Shipping</p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Amazon_Prime_Logo.svg" alt="Prime" style="height: 15px; width: auto; object-fit: contain; margin-bottom: 10px; display: none;">
+            
+            <div class="cart-actions">
+              <select>
+                <option>Qty: 1</option>
+                <option>Qty: 2</option>
+                <option>Qty: 3</option>
+              </select>
+              <span style="color: #ddd;">|</span>
+              <a href="#">Delete</a>
+              <span style="color: #ddd;">|</span>
+              <a href="#">Save for later</a>
+              <span style="color: #ddd;">|</span>
+              <a href="#">See more like this</a>
+            </div>
+          </div>
+          <div class="cart-item-price">
+            ₹89,999.00
+          </div>
+        </div>
+        
+        <div style="text-align: right; font-size: 18px;">
+          Subtotal (1 item): <strong>₹89,999.00</strong>
+        </div>
+      </div>
+      
+      <div class="cart-summary">
+        <div style="color: #007600; font-size: 14px; margin-bottom: 15px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+          Your order is eligible for FREE Delivery.
+        </div>
+        <h3>Subtotal (1 item): <strong>₹89,999.00</strong></h3>
+        <button class="btn btn-primary" style="width: 100%; border-radius: 8px;" onclick="window.location.href='checkout-address.html'">Proceed to Buy</button>
+        <div style="border: 1px solid var(--border-color); border-radius: 5px; padding: 10px; margin-top: 15px; font-size: 14px;">
+          <p><strong>EMI Available</strong></p>
+          <p style="font-size: 12px; color: #565959;">Your order qualifies for EMI with valid credit cards.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <footer>
+    <div class="footer-bottom">
+      <p>&copy; 2026, Atrangi.com, Inc. or its affiliates</p>
+    </div>
+  </footer>
+</body>
+</html>
